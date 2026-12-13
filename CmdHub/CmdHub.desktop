@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=CmdHub
+Comment=Comandi per ogni configurazione
+Exec=sh -c 'cd "$(dirname "%k")" && sh ./avvia.sh'
+Icon=/run/media/alessandro/PENNA USB/CmdHub/icon.svg
+Terminal=false
+Categories=Utility;
