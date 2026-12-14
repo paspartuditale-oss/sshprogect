@@ -85,4 +85,4 @@ Scegli una licenza, per esempio MIT, e indicala qui.
 
 ## Autore
 
-Alessandro Prandini
+Alessandro Prandini https://paypal.me/nessuno186folgore
