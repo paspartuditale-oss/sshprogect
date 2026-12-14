@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/36296122/README.md)
-# SSH Command and More
+# SSH Command and Morehttps://paypal.me/nessuno186folgore
 
 Tutti i comandi SSH, e non solo, raccolti in un posto solo e spiegati in modo semplice.
 
